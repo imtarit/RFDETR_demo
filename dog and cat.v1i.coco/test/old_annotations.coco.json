@@ -1,0 +1,108 @@
+{
+    "info": {
+        "year": "2026",
+        "version": "1",
+        "description": "Exported from roboflow.com",
+        "contributor": "",
+        "url": "https://app.roboflow.com/datasets/dog-and-cat-gygmp-mm3jk/1",
+        "date_created": "2026-02-16T23:23:32+00:00"
+    },
+    "licenses": [
+        {
+            "id": 1,
+            "url": "https://creativecommons.org/licenses/by/4.0/",
+            "name": "CC BY 4.0"
+        }
+    ],
+    "categories": [
+        {
+            "id": 0,
+            "name": "dog-cat",
+            "supercategory": "none"
+        },
+        {
+            "id": 1,
+            "name": "dog",
+            "supercategory": "dog-cat"
+        }
+    ],
+    "images": [
+        {
+            "id": 0,
+            "license": 1,
+            "file_name": "real_kucing_14_jpg.rf.b58fe02a56ff041414fc99e04b54f953.jpg",
+            "height": 432,
+            "width": 432,
+            "date_captured": "2026-02-16T23:23:32+00:00",
+            "extra": {
+                "name": "real_kucing_14.jpg"
+            }
+        },
+        {
+            "id": 1,
+            "license": 1,
+            "file_name": "real_kucing_15_jpg.rf.5b3f25062bd7bd10c282fc62e7cbcc5d.jpg",
+            "height": 432,
+            "width": 432,
+            "date_captured": "2026-02-16T23:23:32+00:00",
+            "extra": {
+                "name": "real_kucing_15.jpg"
+            }
+        },
+        {
+            "id": 2,
+            "license": 1,
+            "file_name": "real_kucing_21_jpg.rf.85cf0d4475d19a606316e873a5a11889.jpg",
+            "height": 432,
+            "width": 432,
+            "date_captured": "2026-02-16T23:23:32+00:00",
+            "extra": {
+                "name": "real_kucing_21.jpg"
+            }
+        },
+        {
+            "id": 3,
+            "license": 1,
+            "file_name": "real_anjing_22_jpg.rf.2a2948c7497f2ba09d9bf43f94ac205b.jpg",
+            "height": 432,
+            "width": 432,
+            "date_captured": "2026-02-16T23:23:32+00:00",
+            "extra": {
+                "name": "real_anjing_22.jpg"
+            }
+        },
+        {
+            "id": 4,
+            "license": 1,
+            "file_name": "real_kucing_22_jpg.rf.a1f3c427a82a50e48d4b371e784fd008.jpg",
+            "height": 432,
+            "width": 432,
+            "date_captured": "2026-02-16T23:23:32+00:00",
+            "extra": {
+                "name": "real_kucing_22.jpg"
+            }
+        }
+    ],
+    "annotations": [
+        {
+            "id": 1,
+            "image_id": 3,
+            "category_id": 1,
+            "bbox": [
+                50,
+                0,
+                382,
+                369
+            ],
+            "area": 140958,
+            "segmentation": {
+                "counts": "XYe07U=:F:I5K9G7H<F4K5K5K5K3M5L5J>B5J5K4L4gM]M`Ie2Z6kMPIb2k6T2L4N2N4K4M3M2N3M2N2O0O2O0O2O1O1O001O10O01O00101N102N1O2M110O001OO02O0O2O0O2O00O10000O010O010O010O10O010O100O02O0000O10O1O10OlIbJV4_5hK_J[NOk5d5kK[J[N0j5g5iKYJ[4g5dK[J[4f5f12O1N2N1O2QJPJ\\4R6_11O2SIlI:OX5W6W12nIhIh4[6WKeIh4_6UKaIi4a6R11N101M3O001O001O100mIUIa5j6d0O1O00fIZIk5f6RJ\\In5d6PJ_Io5Q70011N002N1O1O2N1O1O2N1O2N0O2O00O000010O001OO110O010O01O1O000O20O10O10O10N2O1N2O1O1O2N101N1O2M2M4L02N2jGTK60P7m4iHZK1MP7i4oH]K00j6c4WI^KO0g6b4ZI`KN0f6`4\\IaKM1e6^4^IaKN0c6a4^I`KN0c6`4_I`KO0a6`4`IaKN0`6a4bI^KN2_6`4dI]KM3`6`4cI[KM7_6_4dIYKM8_6`4dIVKM<^6_4mIiJHh0[6`4UJcKi5_4UJaKl5_4SJaKm5_4SJbKl5_4TJ`Kl5`4TJaKk5^4UJdKj5\\4SJdJAP1\\6\\4VJdKj5\\4VJeKh5[4YJeKg5[4YJfKf5Z4YJgKf5Z4[JeKd5\\4\\JeKc5[4]JeKc5[4]JeKc5[4_JdK_5]4bJbK^5_4aJ`J[Oo0S6b4bJ`JZOm0T6c4gJ[KX5g4PJ]Jc0k0]5i4gJWKY5j4fJUK[5k4YJ[JLk0k5k4dJRK^5o4aJPK`5R5QJXJ2e0n5S5]JmJb5T5^JkJc5W5[JhJf5X5ZJhJe5Z5ZJfJf5[5XJfJh5[5WJeJh5_5nIhJQ6]6M2O1N3N1N2N2N3N1N2O1N2N2N3N1N2O1N2N2N3N1N2O1O1N2M3O1N2O1N3M2M3O1O1O0O2O1O1O1O1O1O100N101O1O1O001N2O1O010O1O1O010O100O010O1O00100OO20O10O01O1O001O1N2O010O001O010N110OO20O010O00100O00100O001O100O0010O01O01O01O0O20O01O10O0100O1O010N20O010O0100O00001O010N20O100O100O10000O100O100O1O100O1O10000O100O100O100O1O1O2O1N100O1O100oF\\Ll20b1c3",
+                "size": [
+                    432,
+                    432
+                ]
+            },
+            "iscrowd": 0
+        }
+    ]
+}
